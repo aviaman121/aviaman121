@@ -1,15 +1,13 @@
-![Aman Raj Singh — Backend and Full-Stack Development](banner.png)
+<img src="skyline.png" width="100%" alt="Aman Raj Singh — Computer Science & Engineering · Class of 2027">
 
-## About me
+## About Me
 
-I’m a **B.Tech Computer Science and Engineering student** specializing in **Data Science** at Shivalik College of Engineering, Dehradun (Class of 2027).
+I’m a computer science student specializing in Data Science. I’m learning C++ and exploring how web applications work behind the scenes.
 
-I’m interested in what happens between a click in the browser and a response from the server. I’m learning how to design APIs, organize data and make interfaces clear when something goes wrong.
+## Currently Learning
 
-| Backend | Frontend | Currently learning |
-| :--- | :--- | :--- |
-| REST APIs, SQL and data modeling | Responsive layouts with HTML, CSS and Tailwind CSS | Data structures and algorithms in C++ |
+<img src="learning.png" width="100%" alt="Data structures and algorithms in C++, backend development and REST APIs, SQL and database design">
 
-### Languages and tools
+## Languages &amp; Tools
 
-`C++`  `Python`  `TypeScript`  `MySQL`  `Git`  `GitHub`  `VS Code`
+<img src="tools.png" width="100%" alt="C++, Python, MySQL, Git and VS Code">
