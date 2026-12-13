@@ -10,4 +10,5 @@ I’m a computer science student specializing in Data Science. I’m learning C+
 
 ## Languages &amp; Tools
 
-<img src="tools.png" width="100%" alt="C++, Python, MySQL, Git and VS Code">
+<img src="tools.png?v=2" width="100%" alt="C++, Python, JavaScript, TypeScript, SQL, MySQL, React, Next.js, Node.js, Git, GitHub and VS Code">
+
