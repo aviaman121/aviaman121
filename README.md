@@ -2,7 +2,7 @@
 
 ## About Me
 
-I’m a computer science student specializing in Data Science. I’m learning C++ and exploring how web applications work behind the scenes.
+I’m a computer science student. I’m learning C++ and exploring how web applications work behind the scenes.
 
 ## Currently Learning
 
