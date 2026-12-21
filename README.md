@@ -1,4 +1,4 @@
-<img src="skyline.png" width="100%" alt="Aman Raj Singh — Computer Science & Engineering · Class of 2027">
+<img src="profile-3d.png" width="100%" alt="Aman Raj Singh — Computer Science & Engineering · Class of 2027">
 
 ## About Me
 
